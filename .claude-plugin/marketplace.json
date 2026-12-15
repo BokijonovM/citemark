@@ -1,0 +1,16 @@
+{
+  "name": "citemark",
+  "description": "citemark: get your Next.js site ready for Google AI Overviews and AI Mode.",
+  "owner": {
+    "name": "Muhsinjon Bokijonov",
+    "url": "https://github.com/BokijonovM"
+  },
+  "plugins": [
+    {
+      "name": "citemark",
+      "source": "./",
+      "description": "Audits and fixes a Next.js site so Google can read, index and quote its pages in AI Overviews and AI Mode.",
+      "category": "development"
+    }
+  ]
+}

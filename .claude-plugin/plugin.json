@@ -1,0 +1,13 @@
+{
+  "name": "citemark",
+  "version": "0.1.0",
+  "description": "Audits and fixes a Next.js site so Google can read, index and quote its pages in AI Overviews and AI Mode.",
+  "author": {
+    "name": "Muhsinjon Bokijonov",
+    "url": "https://github.com/BokijonovM"
+  },
+  "homepage": "https://github.com/BokijonovM/citemark",
+  "repository": "https://github.com/BokijonovM/citemark",
+  "license": "MIT",
+  "keywords": ["nextjs", "google-search", "ai-overviews", "ai-mode", "seo", "structured-data"]
+}
